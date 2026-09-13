@@ -9,23 +9,23 @@ class Thread < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/convergent-systems-co/thread/releases/download/v0.1.6/thread_0.1.6_darwin_arm64.tar.gz"
-      sha256 "cf12533d14f9f187e6d41850332bf1808bebcd814669907cfd4030c3b77b9987"
+      url "https://github.com/convergent-systems-co/thread/releases/download/v0.1.7/thread_0.1.7_darwin_arm64.tar.gz"
+      sha256 "c68e5bf1cc3bd561c1f1172e69e03536c7d97b079b651667588fec26483e6358"
     end
     on_intel do
-      url "https://github.com/convergent-systems-co/thread/releases/download/v0.1.6/thread_0.1.6_darwin_amd64.tar.gz"
-      sha256 "149532a0e8d9207b4bf9320ac85bf44b50aba26a0fd93040c993df58ffef7b1e"
+      url "https://github.com/convergent-systems-co/thread/releases/download/v0.1.7/thread_0.1.7_darwin_amd64.tar.gz"
+      sha256 "97f5529583e84099d92af24ad37edd6747981f079cd0c519e1ef8db26d96d6ae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/convergent-systems-co/thread/releases/download/v0.1.6/thread_0.1.6_linux_arm64.tar.gz"
-      sha256 "7dc08b53b5e98c02e02e90d0ac4187766dda832850feab0715437ba410b29a14"
+      url "https://github.com/convergent-systems-co/thread/releases/download/v0.1.7/thread_0.1.7_linux_arm64.tar.gz"
+      sha256 "4e0c7e8485c3f2c009579e01548a1c2fb4334f72ebcf84b4d2e1717d44588599"
     end
     on_intel do
-      url "https://github.com/convergent-systems-co/thread/releases/download/v0.1.6/thread_0.1.6_linux_amd64.tar.gz"
-      sha256 "3e61d0bbe20ec45418ea629a467cfcd9fe9ec3e4c3854b6cb04be8c45fa1b918"
+      url "https://github.com/convergent-systems-co/thread/releases/download/v0.1.7/thread_0.1.7_linux_amd64.tar.gz"
+      sha256 "a3b542db8ad7b4a6086f85d0c25906071bc44eef165e10082550f78ef8396134"
     end
   end
 
