@@ -1,6 +1,6 @@
 class Cairn < Formula
   desc "Track decisions, blockers, and follow-ups with an audit trail"
-  homepage "https://github.com/convergent-systems-co/cairn"
+  homepage "https://cairn.convergent-systems.co/"
   version "0.1.18"
 
   on_macos do
