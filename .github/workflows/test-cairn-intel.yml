@@ -1,0 +1,33 @@
+name: Test Cairn on Intel macOS
+
+on:
+  pull_request:
+    paths:
+      - Formula/cairn.rb
+      - .github/workflows/test-cairn-intel.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: macos-15-intel
+    timeout-minutes: 10
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install and test Cairn from the tap
+        shell: bash
+        run: |
+          test "$(uname -m)" = x86_64
+          brew tap convergent-systems-co/tap "$GITHUB_WORKSPACE"
+          formula=convergent-systems-co/tap/cairn
+          brew install "$formula"
+          executable="$(brew --prefix "$formula")/bin/cairn"
+          file -L "$executable" | grep 'Mach-O 64-bit executable x86_64'
+          "$executable" --version
+          brew test "$formula"
