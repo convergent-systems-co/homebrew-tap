@@ -1,29 +1,29 @@
 class Cairn < Formula
   desc "Track decisions, blockers, and follow-ups with an audit trail"
   homepage "https://cairn.convergent-systems.co/"
-  version "0.1.31"
+  version "0.1.32"
 
   on_macos do
     on_arm do
       url "https://github.com/convergent-systems-co/homebrew-tap/releases/download/cairn-v#{version}/cairn_#{version}_darwin_arm64.tar.gz"
-      sha256 "5e3c72088093e4502311d5c56e13a94b437b51f3871562de5d8fe4dfd4f74ab6"
+      sha256 "3215820ab63a71b7fbff350fcf8849f05c52200c04c80a4788bf185c9da76ba7"
     end
 
     on_intel do
       url "https://github.com/convergent-systems-co/homebrew-tap/releases/download/cairn-v#{version}/cairn_#{version}_darwin_amd64.tar.gz"
-      sha256 "2d35320ba2bcfdfbbd0c37d91828b48c82ffe47a54ffacb614e6462f1a2c184f"
+      sha256 "d11a14f25241a4f0d5655d8ec66228e121f3aef74fa85e5d7ca929d0603e696c"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/convergent-systems-co/homebrew-tap/releases/download/cairn-v#{version}/cairn_#{version}_linux_arm64.tar.gz"
-      sha256 "591f79ab303f0c14aa26171def35344b94bcf0f550cb0f74689a26f8e76b1659"
+      sha256 "8483e84ff4717bc4cc5c9d017c2e18cc637234b24d7357b0047115aed73effe7"
     end
 
     on_intel do
       url "https://github.com/convergent-systems-co/homebrew-tap/releases/download/cairn-v#{version}/cairn_#{version}_linux_amd64.tar.gz"
-      sha256 "758d7ca8e42b661540a85bccefa5ae7e5daf60fbde355a25a1c07a11ef69c263"
+      sha256 "3894f455f5082958e3e10edf03b7f16bf740c3c614b1f47d745d2bb3e6a52674"
     end
   end
 
